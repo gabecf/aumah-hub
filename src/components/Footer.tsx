@@ -56,7 +56,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-6 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-col gap-1 text-center md:text-left">
             <p className="text-xs text-text-dark-bg/60">
-              © 2025 Aumah Hub. Todos os direitos reservados.
+              © 2025 Aumah Hub Marketing e Mídia. Todos os direitos reservados.
             </p>
             <p className="text-xs text-text-dark-bg/40">
               CNPJ 61.111.283/0001-33 · Americana, SP — Brasil
